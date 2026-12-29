@@ -16,14 +16,14 @@
 <meta property="og:image" content="https://ski.riverye.com/ridge.webp">
 <meta property="og:description" content="十條雪道，八人競速。衝上大跳台，在極光下凌空翻轉。">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"雪脊飛馳","alternateName":"Snowcrest Rush","applicationCategory":"GameApplication","genre":"滑雪競速","operatingSystem":"Web","gamePlatform":"Web browser","inLanguage":"zh-Hant","url":"https://ski.riverye.com/","image":"https://ski.riverye.com/ridge.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"}}</script>
-  <script type="module" crossorigin src="/assets/index-Cqt11-Vr.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-BJBQFFg4.css">
+  <script type="module" crossorigin src="/assets/index-C8V5somB.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-B6IRW061.css">
 </head>
 <body>
 <main id="lobby">
   <div class="keyart"></div><div class="flakes"></div>
   <header><div class="brand"><svg viewBox="0 0 78 42" aria-hidden="true"><path fill="currentColor" d="M0 37 32 2l11 18L57 6l20 31H62l-7-14-14 14-11-18-16 18z"/><path fill="#ff632f" d="M20 37 30 26l6 11Z"/></svg> SNOWCREST <em>RUSH</em></div>
-    <nav><button id="help" title="操作指南" aria-label="操作指南"><i data-icon="pad"></i><span>操作指南</span></button><button id="sound" title="音效" aria-label="音效"><i data-icon="volume"></i></button><button id="settings" aria-label="遊戲設定" title="遊戲設定"><i data-icon="gear"></i></button></nav>
+    <nav><a id="course-notes" href="/race-guide.html" aria-label="賽道攻略"><i data-icon="map"></i><span>賽道攻略</span></a><button id="help" title="操作指南" aria-label="操作指南"><i data-icon="pad"></i><span>操作指南</span></button><button id="sound" title="音效" aria-label="音效"><i data-icon="volume"></i></button><button id="settings" aria-label="遊戲設定" title="遊戲設定"><i data-icon="gear"></i></button></nav>
   </header>
   <section class="hero">
     <div class="stripe"><i></i><i></i><i></i> ALPINE SKI RACING</div>
@@ -80,11 +80,14 @@
     <label>穩定鏡頭<input type="checkbox" id="stable"></label>
     <label>顯示最佳幽靈<input type="checkbox" id="showghost" checked></label>
     <p id="padstatus"></p><p>畫質依裝置效能自動調整。穩定鏡頭可減少落地震動和視野變化。</p>
+    <a class="doc-link" href="/privacy.html" target="_blank" rel="noopener">隱私權政策</a>
   </section>
   <section id="break" hidden><small>PAUSED</small><h2>比賽暫停</h2>
     <button class="primary" id="resume">繼續滑行</button><button id="retry">重新起跑</button><button id="options">遊戲設定</button><button id="how">操作指南</button><button class="home">返回選單</button>
   </section>
-  <section id="results" hidden><small id="resultTrack"></small><h2 id="title"></h2><div id="finishTime"></div><div id="stats"></div><p id="note"></p><button class="primary" id="again">再玩一場</button><button class="home">返回選單</button></section>
+  <section id="results" hidden><small id="resultTrack"></small><h2 id="title"></h2><div id="finishTime"></div><div id="stats"></div><p id="note"></p><button class="primary" id="again">再玩一場</button><button class="home">返回選單</button>
+    <a class="doc-link" id="review-course" href="/race-guide.html">看這條賽道的跳台與快線</a>
+  </section>
   <section id="failed" hidden><small>WEBGL</small><h2>無法開啟 3D 雪道</h2><p>請確認瀏覽器已啟用硬體加速和 WebGL 2，再重新載入。</p><button class="home">返回選單</button></section>
 </dialog>
 </body>
